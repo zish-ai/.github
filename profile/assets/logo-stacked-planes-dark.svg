@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Zish-AI logo (stacked planes)">
+  <polygon points="32,36 50,44 32,52 14,44" fill="none" stroke="#FAFAFA" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="32,25 50,33 32,41 14,33" fill="none" stroke="#FAFAFA" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="32,14 50,22 32,30 14,22" fill="#FAFAFA" stroke="#FAFAFA" stroke-width="3" stroke-linejoin="round"/>
+</svg>
